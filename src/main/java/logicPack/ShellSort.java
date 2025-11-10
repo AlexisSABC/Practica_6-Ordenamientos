@@ -1,16 +1,21 @@
 package logicPack;
 
 public class ShellSort {
-    private int[] data;
+    private double[] data;
 
-    //Inicializar ordenamiento
-    public ShellSort(int[] data){
+    // Inicializar ordenamiento
+    public ShellSort(double[] data){
         this.data = data;
         shell(data, data.length);
+
+        // Imprimir resultados
+        for(double item: data){
+            System.out.print(item + ", ");
+        }
     }
 
-    //Algoritmo de Shell
-    public void shell(int[] a, int n){
+    // Algoritmo de Shell
+    public void shell(double[] a, int n){
         int inter = n + 1;
 
         while (inter > 1) {
@@ -23,7 +28,7 @@ public class ShellSort {
 
                 while ((i + inter) < n) {
                     if (a[i] > a[i + inter]) {
-                        int aux = a[i];
+                        double aux = a[i];
                         a[i] = a[i + inter];
                         a[i + inter] = aux;
                         band = true;

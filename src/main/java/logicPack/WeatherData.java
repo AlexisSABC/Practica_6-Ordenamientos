@@ -13,12 +13,12 @@ public class WeatherData {
     private final SimpleStringProperty windSpeed;
     private final SimpleStringProperty windBearing ;
     private final SimpleStringProperty visibility;
-    private final SimpleStringProperty loudCover;
+    private final SimpleStringProperty cloudCover;
     private final SimpleStringProperty pressure;
     private final SimpleStringProperty dailySummary;
 
     //Construir objeto
-    public WeatherData(String formattedDate, String summary, String precipType, String temperature, String apparentTemperature, String humidity, String windSpeed, String windBearing, String visibility, String loudCover, String pressure, String dailySummary){
+    public WeatherData(String formattedDate, String summary, String precipType, String temperature, String apparentTemperature, String humidity, String windSpeed, String windBearing, String visibility, String cloudCover, String pressure, String dailySummary){
         this.formattedDate = new SimpleStringProperty(formattedDate);
         this.summary = new SimpleStringProperty(summary);
         this.precipType = new SimpleStringProperty(precipType);
@@ -28,7 +28,7 @@ public class WeatherData {
         this.windSpeed = new SimpleStringProperty(windSpeed);
         this.windBearing = new SimpleStringProperty(windBearing);
         this.visibility = new SimpleStringProperty(visibility);
-        this.loudCover = new SimpleStringProperty(loudCover);
+        this.cloudCover = new SimpleStringProperty(cloudCover);
         this.pressure = new SimpleStringProperty(pressure);
         this.dailySummary = new SimpleStringProperty(dailySummary);
     }
@@ -43,7 +43,7 @@ public class WeatherData {
     public String getWindSpeed(){return windSpeed.get();};
     public String getWindBearing(){return windBearing.get();};
     public String getVisibility(){return visibility.get();};
-    public String getLoudCover(){return loudCover.get();};
+    public String getCloudCover(){return cloudCover.get();};
     public String getPressure(){return pressure.get();};
     public String getDailySummary(){return dailySummary.get();};
 }

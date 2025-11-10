@@ -1,22 +1,22 @@
 package logicPack;
 
 public class SelectionSort {
-    private int[] data;
+    private double[] data;
 
-    //Inicializar ordenamiento
-    public SelectionSort(int[] data){
+    // Inicializar ordenamiento
+    public SelectionSort(double[] data){
         this.data = data;
         seleccion(data, data.length);
 
-        for(Integer item: data){
+        for(double item: data){
             System.out.print(item + ", ");
         }
     }
 
-    //Algoritmo de seleccion directa
-    public void seleccion(int[] a, int n) {
+    // Algoritmo de selección directa
+    public void seleccion(double[] a, int n) {
         for (int i = 0; i < n - 1; i++) {
-            int menor = a[i];
+            double menor = a[i];
             int k = i;
 
             // Buscar el menor en el resto del arreglo

@@ -6,5 +6,8 @@ module work.practica_6ordenamientos {
     requires java.desktop;
 
     opens guiPack to javafx.fxml;
+    opens logicPack to javafx.base;
+
     exports guiPack;
+    exports logicPack;
 }

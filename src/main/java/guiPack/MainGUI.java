@@ -14,7 +14,7 @@ public class MainGUI extends Application {
         Pane root = new WeatherWindow().getPane();
         root.setStyle("-fx-background-color: gray;");
 
-        Scene scene = new Scene(root, 1200, 400);
+        Scene scene = new Scene(root, 1200, 600);
         stage.setTitle("Practica 6 - Ordenamientos y clima");
         stage.setScene(scene);
         stage.setResizable(false);

@@ -1,10 +1,10 @@
 package logicPack;
 
-public class RadixSort {
+public class RadixSortIntegers {
     private int[] data;
 
     //Inicializar ordenamiento
-    public RadixSort(int[] data){
+    public RadixSortIntegers(int[] data){
         this.data = data;
         radix(data);
 

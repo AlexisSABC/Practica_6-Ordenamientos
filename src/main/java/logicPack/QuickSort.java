@@ -1,20 +1,20 @@
 package logicPack;
 
 public class QuickSort {
-    private int[] data;
+    private double[] data;
 
-    //Inicializar ordenamiento
-    public QuickSort(int[] data){
+    // Inicializar ordenamiento
+    public QuickSort(double[] data){
         this.data = data;
         sort(data, 0, data.length - 1);
 
-        for(Integer item: data){
+        for(double item: data){
             System.out.print(item + ", ");
         }
     }
 
-    //Algoritmo QuickSort
-    public void sort(int[] a, int ini, int fin){
+    // Algoritmo QuickSort
+    public void sort(double[] a, int ini, int fin){
         int izq = ini;
         int der = fin;
         int pos = ini;
@@ -28,7 +28,7 @@ public class QuickSort {
             }
 
             if(pos != der){
-                int aux = a[pos];
+                double aux = a[pos];
                 a[pos] = a[der];
                 a[der] = aux;
                 pos = der;
