@@ -199,5 +199,18 @@ public class WeatherSystem {
         sortTimes[4] = sortByRadix(data.clone());
         sortTimes[5] = sortBySort(data.clone());
         sortTimes[6] = sortByParallel(data.clone());
+
+        /**sortTimes[0] = 10;
+        sortTimes[1] = 10;
+        sortTimes[2] = 10;
+        sortTimes[3] = 10;
+        sortTimes[4] = 10;
+        sortTimes[5] = 10;
+        sortTimes[6] = 10;*/
+    }
+
+    //Devolver arreglo de tiempoes
+    public long[] getSortTimes(){
+        return sortTimes;
     }
 }

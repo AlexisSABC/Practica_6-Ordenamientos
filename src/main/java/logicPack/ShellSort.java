@@ -7,11 +7,6 @@ public class ShellSort {
     public ShellSort(double[] data){
         this.data = data;
         shell(data, data.length);
-
-        // Imprimir resultados
-        for(double item: data){
-            System.out.print(item + ", ");
-        }
     }
 
     // Algoritmo de Shell

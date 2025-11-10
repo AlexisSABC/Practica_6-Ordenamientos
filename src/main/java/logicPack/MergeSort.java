@@ -7,10 +7,6 @@ public class MergeSort {
     public MergeSort(double[] data){
         this.data = data;
         sort(data, 0, data.length - 1);
-
-        for(double item: data){
-            System.out.print(item + ", ");
-        }
     }
 
     // Primera parte de Merge Sort

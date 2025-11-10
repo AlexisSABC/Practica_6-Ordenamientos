@@ -7,10 +7,6 @@ public class RadixSortIntegers {
     public RadixSortIntegers(int[] data){
         this.data = data;
         radix(data);
-
-        for(Integer item: data){
-            System.out.print(item + ", ");
-        }
     }
 
     //Algoritmo Radix Sort

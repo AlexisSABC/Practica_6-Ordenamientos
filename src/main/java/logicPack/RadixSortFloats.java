@@ -7,16 +7,28 @@ public class RadixSortFloats {
     public RadixSortFloats(double[] data) {
         this.data = data;
         radixDouble(data);
-
-        for (double item : data) {
-            System.out.print(item + ", ");
-        }
     }
 
     private void radixDouble(double[] a) {
-        // Solo trabajar con positivos
         long[] posLong = toLongArray(a);
+
+        // Encontrar el mínimo (por si hay negativos)
+        long min = getMin(posLong);
+        if (min < 0) {
+            for (int i = 0; i < posLong.length; i++) {
+                posLong[i] -= min; // desplazar todos para que sean >= 0
+            }
+        }
+
         radix(posLong);
+
+        // Desplazar de vuelta al final
+        if (min < 0) {
+            for (int i = 0; i < posLong.length; i++) {
+                posLong[i] += min;
+            }
+        }
+
         for (int i = 0; i < a.length; i++) {
             a[i] = posLong[i] / (double) precisionFactor;
         }
@@ -68,5 +80,11 @@ public class RadixSortFloats {
         long max = a[0];
         for (long num : a) if (num > max) max = num;
         return max;
+    }
+
+    private long getMin(long[] a) {
+        long min = a[0];
+        for (long num : a) if (num < min) min = num;
+        return min;
     }
 }

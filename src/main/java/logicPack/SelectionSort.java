@@ -7,10 +7,6 @@ public class SelectionSort {
     public SelectionSort(double[] data){
         this.data = data;
         seleccion(data, data.length);
-
-        for(double item: data){
-            System.out.print(item + ", ");
-        }
     }
 
     // Algoritmo de selección directa
