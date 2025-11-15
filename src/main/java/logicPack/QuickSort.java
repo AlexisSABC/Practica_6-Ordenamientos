@@ -11,6 +11,10 @@ public class QuickSort {
 
     // Algoritmo QuickSort
     public void sort(double[] a, int ini, int fin){
+        if(a[ini] == a[fin]){
+            return;
+        }
+
         int izq = ini;
         int der = fin;
         int pos = ini;

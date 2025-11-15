@@ -11,7 +11,7 @@ public class WeatherData {
     private final SimpleStringProperty apparentTemperature;
     private final SimpleStringProperty humidity;
     private final SimpleStringProperty windSpeed;
-    private final SimpleStringProperty windBearing ;
+    private final SimpleStringProperty windBearing;
     private final SimpleStringProperty visibility;
     private final SimpleStringProperty cloudCover;
     private final SimpleStringProperty pressure;
